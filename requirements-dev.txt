@@ -4,5 +4,5 @@ pytest-cov==7.1.0
 responses==0.26.3
 ruff==0.17.8
 mypy==2.5.0
-types-PyYAML==6.0.12.20261220
+types-PyYAML==6.0.12.20261223
 pre-commit==4.7.0
